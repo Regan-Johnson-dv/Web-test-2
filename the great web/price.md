@@ -1,0 +1,1 @@
+had server full of minors information and CSAM #predator 

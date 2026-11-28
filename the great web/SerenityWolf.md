@@ -1,0 +1,2 @@
+#predatorsupporter [[Supra(Starrzzi)]], [[Queen v]], [[Snowymoonleopard]], [[Dark Cloak]], [[Silver dragon God]], [[Queen_wolf]], [[Daddy turtle]], [[Demonic Rain]], [[demonic thorn]], [[demonic cole]], [[DemonQueen420]], [[Devilghost]], [[FoxStorm]], [[KawaiiPop]], [[Lee_s corrupted]], [[Michael Azzopardi]], [[Prince F]], [[Ravensthebaddie]], [[Rav4n_Wolf]], [[Sagewolf]], [[Scarthedemon]], [[shockdog]], [[SuperWolfArt]] ex vrchat son, [[UnholyGuardian]], [[Wolfonex]], [[Ivy Rune]](Dating)
+- Said "Thats Pedophilia, but that's ok!"
